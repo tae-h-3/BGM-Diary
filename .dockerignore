@@ -1,0 +1,9 @@
+venv/
+backup/
+_to_delete/
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+_share/
+docs/

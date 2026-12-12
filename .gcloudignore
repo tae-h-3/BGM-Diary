@@ -1,0 +1,11 @@
+# Cloud Run에 올릴 때 빼는 파일 (안 빼면 venv 수백 MB까지 올라가요)
+.gcloudignore
+.git/
+venv/
+backup/
+_to_delete/
+__pycache__/
+*.pyc
+.DS_Store
+_share/
+docs/
